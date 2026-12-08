@@ -21,7 +21,7 @@ dependencies = [
 # Optional on-PC vocal separation for singing faces. Large (PyTorch); install
 # with `uv sync --extra vocals`. Without it, pass a vocals-only file instead.
 vocals = [
-    "audio-separator[cpu]==0.48.0",
+    "audio-separator[cpu]==0.49.1",
     "audioread>=3.0.1,<4",
 ]
 
